@@ -1,0 +1,7 @@
+---
+# vars file for nginx-role
+http_port: 80
+server_name: ex.com
+backend_host: 127.0.0.1
+backend_port: 5000
+

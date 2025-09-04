@@ -1,0 +1,6 @@
+---
+- name: nginx play
+  hosts: host1
+  become: yes
+  roles:
+    - nginx-role 

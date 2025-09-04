@@ -1,0 +1,4 @@
+---
+# vars file for db-role
+db_name: mydb
+db_user: myuser
